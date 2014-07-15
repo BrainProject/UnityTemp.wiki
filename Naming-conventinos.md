@@ -3,6 +3,10 @@
 - methods and functions: "PascalCase" - Same as with class names.
 	- variables: “lowerCamelCase” - Classic naming convention for identification of variables. It is similar to PascalCase, except the first character, wich is lower.
 	- constants: UPPER_WITH_UNDERSCORES - All characters are upper and words are spearated by underscore character.
+- author: Every script should have an author written in header. Header should look like this:
+	/*
+	  Created by: <author_name>
+	*/
 
 ### Project/scene:
 - objects: "Capital name" - Name of objects with first letter upper and words separated by spaces.
