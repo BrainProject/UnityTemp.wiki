@@ -5,7 +5,7 @@
 	- constants: UPPER_WITH_UNDERSCORES - All characters are upper and words are spearated by underscore character.
 - author: Every script should have an author written in header. Header should look like this:
 	/*
-	  Created by: <author_name>
+	  Created by: \<author_name>
 	*/
 
 ### Project/scene:
