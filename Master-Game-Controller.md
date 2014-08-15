@@ -1,7 +1,7 @@
 # Master Game Controller - MGC
 It is Game object with several components designed to control main flow of application (scenes loading, logging, etc.). Design is based on 'Singleton' design pattern: there is always only one instance of the the objcet (zero at the start of application). MGC have `DontDestroy` property, so it is persistent across all scenes. 
 
-MGC replaces older `GameController` object - it takes all its responsibilities and add some new one. And mainly - it should quite simplify things...
+MGC replaces older `GameController` object - it takes all its responsibilities and add some new ones. And mainly - it should quite simplify things...
 
 
 ## Accessing MGC
@@ -27,12 +27,12 @@ Used for logging in-game events. To use it, call:
 `MGC.Instance.logger.AddEntry("text of log-entry");`
 See [Logger](https://github.com/BrainProject/UnityTemp/wiki/Logger) page for more details.
 
-#### LevelLoader (script)
+#### SceneLoader (script)
 Used for transition between Unity scenes, usually with "fade-through-white" effect.
-To load level with fade, use:
-`MGC.Instance.sceneLoader.LoadLevel("MyScene");`
+To load new scene with fade, use:
+`MGC.Instance.sceneLoader.LoadScene("MyScene");`
 
-You can also use direct call of `Application.LoadLevel("MySuperScene");` - it will have no negative effect on LevelLoader or MGC
+You can still use direct calls of `Application.LoadLevel("MySuperScene");` - it will have no negative effect on LevelLoader or MGC
 
 #### Debug GUI (part of MGC script
 
