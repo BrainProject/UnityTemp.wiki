@@ -1,7 +1,7 @@
 # Master Game Controller - MGC
 It is Game object with several components designed to control main flow of application (scenes loading, logging, etc.). Design is based on 'Singleton' design pattern: there is always only one instance of the the objcet (zero at the start of application). MGC have `DontDestroy` property, so it is persistent across all scenes. 
 
-MGC replaces older `GameController` object.
+MGC replaces older `GameController` object - it takes all his responsibilities and add some new one. And mainly - it should quite simplify things...
 
 ## Accessing MGC
 MGC has static member `Instance` returning pointer to itself. Therefore, you can get pointer to MGC from any script simply by calling `MGC.Instance`. No special Game Object or initialization is required at your scenes/scripts. 
