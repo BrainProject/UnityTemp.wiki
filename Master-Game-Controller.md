@@ -15,8 +15,18 @@ MGC can store global properties. This can be use to "handle" variables across th
 Nevertheless, this feature should be used for "truly" global variables, not something related to only one mini-games.
 
 ### Global components
-MGC is derived from GameObject. Therefore, it can have the same set of components. Three components are already defined, more will probably follow...
+MGC is derived from GameObject. Therefore, it can have the same set of components. Some components are already defined, more will probably follow...
 
 #### Logger (script)
 Used for logging in-game events. To use it, call:
-``
+`MGC.Instance.logger.AddEntry("text of log-entry");`
+See [Logger](https://github.com/BrainProject/UnityTemp/wiki/Logger) page for more details.
+
+#### LevelLoader (script)
+Used for transition between Unity scenes, usually with "fade-through-white" effect.
+To load level with fade, use:
+`MGC.Instance.sceneLoader.LoadLevel("MyScene");`
+
+You can also use direct call of `Application.LoadLevel("MySuperScene");` - it will have no negative effect on LevelLoader or MGC
+
+### Debug GUI (part of MGC script)
