@@ -14,21 +14,14 @@ You can combine more syntaxes if you like. We recommend C# one, as it has direct
 You can use C# syntax, like:
 
 `
-/// <summary>
-
-/// Method for finding largest prime.
-
-/// </summary>
-
-/// <remarks>
-
-/// It will probably take some time
-
-/// </remark>
-
-/// <returns> The largest prime</returns>
-
-long int findLargestPrime()
+    /// <summary>
+    /// Method for finding largest prime.
+    /// </summary>
+    /// <remarks>
+    /// It will probably take some time
+    /// </remark>
+    /// <returns> The largest prime</returns>
+    long int findLargestPrime()
 `
 
 See e.g. [C# and XML Source Code Documentation](http://www.codeproject.com/Articles/11082/C-and-XML-Source-Code-Documentation) article for more details.
