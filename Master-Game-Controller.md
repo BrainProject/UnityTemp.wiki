@@ -6,7 +6,9 @@ MGC replaces older `GameController` object - it takes all its responsibilities a
 
 ## Accessing MGC
 MGC has static member `Instance` returning a pointer to itself. Therefore, you can get pointer to MGC from any script simply by calling: 
+
 `MGC.Instance`. 
+
 No special Game Object or initialization is required at your scenes/scripts. 
 
 During the first call of `Instance`, MGC creates an instance of itself (yes, this sound weird, but it is so), this instance is initialized and valid pointer is returned. All subsequent calls just returns valid pointer to MGC instance. 
