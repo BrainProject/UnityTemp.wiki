@@ -1,0 +1,2 @@
+# Master Game Controller - MGC
+It is Game object with several components designed to control main flow of application (scenes loading, logging, etc.). Design is based on 'Singleton' design pattern: there is always only one instance of the  
