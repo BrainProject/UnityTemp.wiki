@@ -11,4 +11,12 @@ During the first call of `Instance`, MGC instance is created and initialized and
 
 ## Using MGC
 ### Global properties
-MGC can store global properties. 
+MGC can store global properties. This can be use to "handle" variables across the scenes. 
+Nevertheless, this feature should be used for "truly" global variables, not something related to only one mini-games.
+
+### Global components
+MGC is derived from GameObject. Therefore, it can have the same set of components. Three components are already defined, more will probably follow...
+
+#### Logger (script)
+Used for logging in-game events. To use it, call:
+``
