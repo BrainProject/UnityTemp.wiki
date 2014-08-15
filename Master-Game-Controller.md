@@ -7,7 +7,7 @@ MGC replaces older `GameController` object - it takes all its responsibilities a
 ## Accessing MGC
 MGC has static member `Instance` returning a pointer to itself. Therefore, you can get pointer to MGC from any script simply by calling: 
 
-`MGC.Instance`. 
+`MGC.Instance` 
 
 No special Game Object or initialization is required at your scenes/scripts. 
 
@@ -17,7 +17,7 @@ Therefore, you can debug your scenes directly (without loading "Main" scene firs
 
 ## Using MGC
 ### Global properties
-MGC can store global properties. This can be use to "carry on" global variables across the scenes, e. g. "currentBrainPart" variable, that can be used for color-schemes in minigames...
+MGC can store global properties. This can be use to "carry on" global variables across the scenes, e. g. `currentBrainPart` variable, that can be used for adjusting the color-schemes of mini-games...
 
 Nevertheless, this feature of MGC should be used for "truly global" variables, not something that is related only to single mini-game with more scenes.
 
@@ -26,18 +26,21 @@ MGC is derived from GameObject. Therefore, it can have the same set of component
 
 #### Logger (script)
 Used for logging in-game events. To use it, call:
+
 `MGC.Instance.logger.AddEntry("text of log-entry");`
+
 See [Logger](https://github.com/BrainProject/UnityTemp/wiki/Logger) page for more details.
 
 #### SceneLoader (script)
 Used for transition between Unity scenes, usually with "fade-through-white" effect.
 To load new scene with fade, use:
+
 `MGC.Instance.sceneLoader.LoadScene("MyScene");`
 
-You can still use direct calls of `Application.LoadLevel("MySuperScene");` - it will have no negative effect on LevelLoader or MGC
+You can still use direct calls of `Application.LoadLevel("MySuperScene");` This will have no negative effect on LevelLoader or MGC.
 
-#### Debug GUI (part of MGC script
+#### Debug GUI (part of MGC script)
+Just for debugging purposes. 
 
-
-#### GUITexture
-Used for fading.
+#### GUITexture component
+Used for fading between scenes.
