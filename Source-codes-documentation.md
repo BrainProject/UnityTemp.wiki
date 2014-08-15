@@ -10,16 +10,23 @@ There is already prepared doxygen configuration file, so if you want latest vers
 
 You can combine more syntaxes if you like. We recommend C# one, as it has direct support from Visual Studio...
 
-#### C\#
+#### C##
 You can use C# syntax, like:
 
 `   /// <summary>`
+
 `   /// Method for finding largest prime.`
+
 `    /// </summary>`
+
 `    /// <remarks>`
+
 `    /// It will probably take some time`
+
 `    /// </remark>`
+
 `    /// <returns> The largest prime</returns>`
+
 `    long int findLargestPrime()`
 
 
