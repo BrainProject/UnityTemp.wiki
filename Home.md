@@ -1,1 +1,3 @@
 These wiki pages are designed mainly for developers and programmers of Newron project. See the right-hand side menu for list of topics...
+
+If you are new, we recommend to start with [Master Game Controller](https://github.com/BrainProject/UnityTemp/wiki/Master-Game-Controller) page.
