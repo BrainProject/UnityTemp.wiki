@@ -1,9 +1,10 @@
 ### You should write comments in your codes. 
+You really should...
 
 ### Why use some syntax of comments
 Any comments are better than no comments. But, if your comments will be formatted, it will be even better. It will be indexed by intelisense, searchable, etc. Mainly, we can use tools like [Doxygen](http://www.stack.nl/~dimitri/doxygen/), to create documentation of whole project, which is great help (not only) to new developers.
 
-There is already prepared doxygen configuration file, so if you want latest version of documentation, run doxygen, use configuration file stored in "Documentation" folder of repository and you have it in a minute.
+There is already prepared doxygen configuration file, so if you want latest version of documentation, run doxygen, use configuration file stored in "Documentation" folder of repository and you have it in a minute. Later, will can publish documentation somewhere online and add some magic into project to generate new 'build' of documenation each night.
 
 ### Syntaxes
 
