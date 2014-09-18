@@ -1,4 +1,3 @@
-
 Following shortcuts should work in Newron:
 
 * i   - evoke GUI menu
