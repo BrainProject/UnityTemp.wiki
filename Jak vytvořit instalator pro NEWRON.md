@@ -9,7 +9,7 @@ Pro editování custom dialogů pak CoolSoft NSISDialogDesigner (extra-drsňáci
 
 ## Postup:
 
-1. nachystat data - zkopírovat do této složky newron.exe,  Newron_Data a SDK\KinectSDK-v1.8-Setup.exe
+1. nachystat data: zkopírovat akutální build (`newron.exe`,  složku `Newron_Data`) a `SDK\KinectSDK-v1.8-Setup.exe` do složky `PostBuild`.
 1.  upravit textové soubory - hlavně asi version.txt
 1.  Spustit NSIS
 1.  načíst "Newron_installer.nsi"
