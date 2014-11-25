@@ -1,5 +1,5 @@
 
-## je potřeba:
+## Je potřeba:
 
 NSIS: 
 [http://sourceforge.net/projects/nsis/](http://sourceforge.net/projects/nsis/)
