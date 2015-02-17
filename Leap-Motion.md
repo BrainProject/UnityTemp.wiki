@@ -18,6 +18,11 @@ https://developer.leapmotion.com/documentation/csharp/api/Leap_Classes.html
 Some simple gestures as circle or swipe are implemented in default libraries, but there are far more in **Leap Motion Starter Kit for Unity**, which is available in Unity Asset store for free. References:
 https://developer.leapmotion.com/documentation/csharp/devguide/Unity_Starter_Kit.html
 
+### Helpful links
+
+Download Leap Motion software or SDK:
+https://www.leapmotion.com/setup
+
 ### What is better, cold beer or hot tea with rum?
 
 Depends on whether.
