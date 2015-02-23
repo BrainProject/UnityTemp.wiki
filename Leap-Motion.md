@@ -22,6 +22,7 @@ https://developer.leapmotion.com/documentation/csharp/devguide/Unity_Starter_Kit
 
 Download Leap Motion software or SDK:
 https://www.leapmotion.com/setup
+
 API Overview: 
 https://developer.leapmotion.com/documentation/csharp/devguide/Leap_Overview.html
 
