@@ -20,9 +20,10 @@ https://developer.leapmotion.com/documentation/csharp/devguide/Unity_Starter_Kit
 
 ### Helpful links
 
-    Download Leap Motion software or SDK:
+Download Leap Motion software or SDK:
 https://www.leapmotion.com/setup
-    API Overview: 
+
+API Overview: 
 https://developer.leapmotion.com/documentation/csharp/devguide/Leap_Overview.html
 
 ### What is better, cold beer or hot tea with rum?
