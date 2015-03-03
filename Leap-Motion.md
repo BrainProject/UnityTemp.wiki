@@ -8,7 +8,7 @@ The computer hardware sensor device that supports hand and finger motions as inp
 Even though the plugins are not supported in the free version of Unity, they are such a good friends with the Leap team that there is an easy way to set up a leap motion project in Unity. Instructions here:
 https://developer.leapmotion.com/documentation/csharp/devguide/Project_Setup.html
 Download Leap libraries here:
-https://developer.leapmotion.com/downloads/unity
+https://developer.leapmotion.com/downloads
 
 ### How can I use Leap Motion in my Unity project?
 
