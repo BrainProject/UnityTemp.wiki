@@ -10,7 +10,7 @@ https://developer.leapmotion.com/documentation/csharp/devguide/Project_Setup.htm
 Download Leap libraries here:
 https://developer.leapmotion.com/downloads
 
-Basicly copy LibLeap.dylib and LibLeapCSarp.dylib into project folder and LeapCSharp.NET3.5.dll into project/Assets folder.
+[OSX] Copy LibLeap.dylib and LibLeapCSarp.dylib into project folder and LeapCSharp.NET3.5.dll into project/Assets folder.
 
 ### How can I use Leap Motion in my Unity project?
 
