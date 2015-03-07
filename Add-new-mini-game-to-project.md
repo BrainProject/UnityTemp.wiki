@@ -1,4 +1,3 @@
-Integration of new mini-game should be quite easy. 
 
 ## Configuration of mini-game
 
@@ -7,7 +6,7 @@ Integration of new mini-game should be quite easy.
 1. Name new instance
 1. Configure mini-game - add names of scenes, difficulty, etc. For detailed description of parameters, check comments inside "MinigamesProperties.cs"
 
-## Changes in codes of your minigame
+## Changes in codes of your mini-game
 * you can acess Master Game Controller (see [MGC page](https://github.com/BrainProject/UnityTemp/wiki/Master-Game-Controller)) anywhere it is necessary. MGC is the singleton, therefore there is no need for instancing it or what-ever... just call it...
 * When the mini-game starts, you should call: `MGC.Instance.minigameStates.SetPlayed([name], [diff]);`
 * When the mini-game end, you should call: `MGC.Instance.FinishMinigame();`
