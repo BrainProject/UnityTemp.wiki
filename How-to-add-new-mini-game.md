@@ -8,7 +8,7 @@
 1. Save the scene.
 1. Add necessary calls into codes of your mini-game...
 
-2. If You are editing configuration of existing mini-game, remember to hit 'Save all changes' button in 'Configurator' game object inspector script.
+* If You are editing configuration of existing mini-game, remember to hit 'Save all changes' button in 'Configurator' game object inspector script.
 
 ## Changes in codes of your mini-game
 * you can acess Master Game Controller (see [MGC page](https://github.com/BrainProject/UnityTemp/wiki/Master-Game-Controller)) anywhere it is necessary. MGC is the singleton, therefore there is no need for instancing it or what-ever... just call it...
