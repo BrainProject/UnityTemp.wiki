@@ -11,6 +11,7 @@ Download Leap libraries here:
 https://developer.leapmotion.com/downloads
 
 [OSX] Copy LibLeap.dylib and LibLeapCSarp.dylib into project folder and LeapCSharp.NET3.5.dll into project/Assets folder.
+https://developer.leapmotion.com/getting-started/unity/free
 
 ### How can I use Leap Motion in my Unity project?
 
