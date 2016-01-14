@@ -4,7 +4,7 @@
 1. Open the scene: "MinigamesConfiguration".
 1. Select "Confiurator" object in scene hierarchy
 1. Fill all fields in the inspector. Check comments inside `MinigamesProperties.cs` for detailed description.
-1. Hit the "Add mini-game" button. New object should appear under `Mini-games`.
+1. Hit the "Add mini-game" button. New object should appear under `Mini-games-configurations` game-object.
 1. Save the scene.
 1. Add necessary calls into codes of your mini-game...
 
