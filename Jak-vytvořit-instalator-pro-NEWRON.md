@@ -1,8 +1,8 @@
 
 ## Je potřeba:
 
-NSIS: 
-[http://sourceforge.net/projects/nsis/](http://sourceforge.net/projects/nsis/)
+NSIS: je potřeba verze 3.0 nebo novější. Verze 2.5 nepodporuje české znaky... 
+[http://nsis.sourceforge.net/Download](http://nsis.sourceforge.net/Download)
 
 Pro editování custom dialogů pak CoolSoft NSISDialogDesigner (extra-drsňáci si vystačí s notepadem):
 [http://coolsoft.altervista.org/en/nsisdialogdesigner](http://coolsoft.altervista.org/en/nsisdialogdesigner)
